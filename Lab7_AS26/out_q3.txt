@@ -1,0 +1,22 @@
+Q3.1 Dijkstra from vertex 0 (data/graph.txt)
+     to 0: distance   0   path 0
+     to 1: distance   7   path 0 -> 1
+     to 2: distance   9   path 0 -> 2
+     to 3: distance  20   path 0 -> 2 -> 3
+     to 4: distance  20   path 0 -> 2 -> 5 -> 4
+     to 5: distance  11   path 0 -> 2 -> 5
+     matches Bellman-Ford on 500/500 random graphs with non-negative weights
+
+Q3.3 Kruskal total == Prim total on 300/300 random connected graphs
+
+Q3.4 timing (ms, best of 5), V = 1000
+     graph           E   Kruskal Prim(heap) Prim(array)
+     sparse       3000      1.06      1.34      25.37
+     dense      250000     49.30    563.33      80.61
+     (dense: sorting the edges alone takes 47.37 ms)
+     (dense: Prim(heap) can push up to 2E = 500000 entries; Kruskal stops after V-1 = 999 tree edges)
+
+Q3.5 Dijkstra with one negative edge
+     edges (u, v, w): [(0, 1, 1), (1, 2, 1), (0, 3, 2), (3, 1, -5)]  source 0
+     Dijkstra     : [0, 1, 2, 2]
+     Bellman-Ford : [0, -3, -2, 2] (correct)

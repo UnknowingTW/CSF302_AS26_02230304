@@ -1,0 +1,63 @@
+
+=== data/english_license.txt ===
+characters: 35149   distinct: 76
+    char    freq code length  code
+     ' '    5835           3  111
+     'e'    3106           3  000
+     'a'    1793           4  0011
+     'i'    2037           4  0110
+     'n'    1804           4  0100
+     'o'    2503           4  1011
+     'r'    2073           4  0111
+     't'    2300           4  1001
+     'c'    1088           5  10001
+     'd'     870           5  01010
+     'h'    1011           5  10000
+     'l'     800           5  00100
+  ... (64 more characters)
+decoded text equals original: True
+
+=== data/python_code.txt ===
+characters: 102948   distinct: 90
+    char    freq code length  code
+     ' '   31563           2  11
+     'a'    4417           4  0000
+     'e'    6485           4  0111
+     'n'    4610           4  0011
+     's'    4589           4  0010
+     't'    5533           4  0101
+    '\n'    2690           5  01100
+     '_'    2304           5  00011
+     'i'    4252           5  10110
+     'l'    2442           5  01000
+     'o'    3798           5  10100
+     'p'    2154           5  00010
+  ... (78 more characters)
+decoded text equals original: True
+
+=== data/transactions.txt ===
+characters: 80035   distinct: 5
+    char    freq code length  code
+     '0'   40036           1  1
+    '\n'   19999           2  00
+     '1'   11087           3  011
+     '2'    1986           4  0100
+     '5'    6927           4  0101
+decoded text equals original: True
+
+=== data/tiny.txt (whole table) ===
+'abracadabra'
+    char    freq code length  code
+     'a'       5           1  0
+     'b'       2           3  110
+     'c'       1           3  100
+     'd'       1           3  101
+     'r'       2           3  111
+decoded OK: True   bits: 23 vs fixed: 88
+
+SUMMARY
+file                           chars  8-bit bits  huffman bits   ratio  avg bits/char  entropy ok
+data/english_license.txt       35149      281192        162016   0.576          4.609    4.573 True
+data/python_code.txt          102948      823584        442521   0.537          4.298    4.259 True
+data/transactions.txt          80035      640280        148947   0.233          1.861    1.833 True
+data/tiny.txt                     11          88            23   0.261          2.091    2.040 True

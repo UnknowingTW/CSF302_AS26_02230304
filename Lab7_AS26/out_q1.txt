@@ -1,0 +1,24 @@
+Q1.1 input : [(1, 4), (3, 5), (0, 6), (5, 7), (3, 9), (5, 9), (6, 10), (8, 11), (8, 12), (2, 14), (12, 16)]
+     earliest finish picks: [(1, 4), (5, 7), (8, 11), (12, 16)]
+     earliest start  picks: [(0, 6), (6, 10), (12, 16)]
+     shortest        picks: [(3, 5), (5, 7), (8, 11), (12, 16)]
+
+Q1.2 earliest start: counterexample [(3, 12), (5, 7), (11, 12)]
+     earliest start    -> 1 activity: [(3, 12)]
+     earliest finish   -> 2 activities: [(5, 7), (11, 12)]
+
+Q1.2 shortest duration: counterexample [(7, 10), (10, 11), (10, 11)]
+     shortest duration -> 1 activity: [(10, 11)]
+     earliest finish   -> 2 activities: [(7, 10), (10, 11)]
+
+     inputs (of 20000) where earliest finish lost to another rule: 0
+
+Q1.3 items (value, weight) = [(60, 10), (100, 20), (120, 30)] capacity 50
+     fractional knapsack value = 240.0  taken (index, fraction) = [(0, 1.0), (1, 1.0), (2, 0.6666666666666666)]
+
+Q1.4 worst greedy/optimal ratio over 200000 random inputs = 0.059
+     input (items as (value, weight)), capacity: ([(1, 1), (17, 23)], 23)
+     greedy = 1  optimal = 17
+     hand-made, capacity 10: greedy=2  optimal=19  ratio=0.105
+     hand-made, capacity 100: greedy=2  optimal=199  ratio=0.010
+     hand-made, capacity 1000: greedy=2  optimal=1999  ratio=0.001

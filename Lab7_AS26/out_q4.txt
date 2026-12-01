@@ -1,0 +1,42 @@
+Q4.1 quickselect (median) vs sorted(a)[k]; times in ms, best of 3
+             n  quickselect  sort+index   ratio
+         10000         3.73        1.35    2.77
+        100000        15.30       13.73    1.11
+       1000000       137.23      193.69    0.71
+     correct on 2000/2000 random small inputs (with duplicates)
+     fair comparison: quickselect vs my quicksort_improved (both pure Python), ms
+         10000 quickselect     1.52   quicksort_improved+index    12.21   ratio 0.12
+        100000 quickselect    15.85   quicksort_improved+index   149.48   ratio 0.11
+
+Q4.2 Miller-Rabin vs trial division on 20 random 12-digit numbers
+             number     MR  trial    MR us   trial us
+       409285789102  False  False      2.3        0.9
+       304450498308  False  False      0.7        0.3
+       698601903695  False  False      0.5        4.8
+       234965897304  False  False      0.6        0.4
+       518263172443  False  False     13.0        3.0
+       823464400362  False  False      0.6        0.3
+       795859603680  False  False      0.3        0.2
+       291194573494  False  False      0.2        0.2
+       230199684611  False  False      0.7        1.0
+       630879614212  False  False      0.6        0.4
+       872580124477  False  False      9.6     1105.9
+       129278111501  False  False      1.0        1.0
+       590091608132  False  False      0.4        0.3
+       681162004784  False  False      0.3        0.1
+       751178110423  False  False      0.6        0.8
+       310691151800  False  False      0.6        0.3
+       327297434149  False  False      0.8        1.1
+       282831210232  False  False      0.6        0.3
+       599885663248  False  False      0.6        0.4
+       464082011048  False  False      0.6        0.4
+     agree on 20/20; primes among them: 0
+     total time: Miller-Rabin 0.034 ms, trial division 1.122 ms
+     20 12-digit PRIMES: Miller-Rabin says prime for 20/20; time MR 1.741 ms vs trial 203.8 ms  (x117)
+     disagreements for all n < 20000: 0
+
+Q4.3 561 = 3 x 11 x 17 (Carmichael), 1 round, 1000 runs
+     answered 'prime' 18 times = 1.8%
+     exact: 8 of the 558 bases 2..559 are 'strong liars' -> 1.4%
+     (a plain Fermat test would be fooled by every base coprime to 561: 318 of 559 bases)
+     with k rounds the chance of a wrong 'prime' is at most 0.014^k
