@@ -67,7 +67,7 @@ def run_benchmark():
         print(f"  avg: linear={avg_linear*1e6:.3f} us  binary={avg_binary*1e6:.3f} us")
 
     return results
-
+ti
 
 def save_csv(results, path="q1_results.csv"):
     with open(path, "w", newline="") as f:
